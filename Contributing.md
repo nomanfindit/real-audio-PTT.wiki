@@ -4,7 +4,7 @@ Contributions, experiment reports and critical reviews are welcome.
 
 ## Good places to start
 
-- Run the Compose setup on **Linux or Windows** and report the result.
+- Run the Compose setup on **Windows** and report the result.
 - Try the lab on **two physical devices** over a LAN and document what was needed.
 - Add a forecasting baseline (EWMA, slope alternatives) to AMRE with tests.
 - Build a second media adapter.

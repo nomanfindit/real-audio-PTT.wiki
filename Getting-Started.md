@@ -19,7 +19,7 @@ This starts two containers on loopback:
 | `livekit` | `livekit/livekit-server:v1.13.11` in development mode | 7880 (signalling), 7881 (TCP media), 7882/udp (media) |
 | `lab` | `ghcr.io/nomanfindit/real-audio-ptt:latest` | 8080 (web client and control API) |
 
-Verified with the real-browser smoke tests on Docker Desktop for macOS. Linux and Windows hosts have not been tested yet; reports are welcome.
+CI runs this path on Linux on every push and sends real WebRTC audio through it with two headless Chrome clients. It was also verified on Docker Desktop for macOS. Windows has not been tested yet; reports are welcome.
 
 ## Option 2: Lab image with your own LiveKit server
 
